@@ -80,27 +80,6 @@ Verification
   Inverse operations
   Independent derivations
 
-## established schools and systems
-There are several bodies of techniques worth studying independently
-System                    Central idea
-Trachtenberg System       Mechanical digit-by-digit rules that reduce multiplication to
-simpler operations. [2]
-Vedic Mathematics         A collection of arithmetic and algebraic shortcuts organized
-around named rules
-Soroban / Anzan           Performing calculations by manipulating a visualized abacus. [3
-Flash Anzan               Rapid accumulation of numbers presented in succession
-Left-to-right arithmetic Calculate the most significant digits first, progressively
-refining the answer.
-Russian peasant           Multiplication through repeated doubling, halving and addition
-multiplication
-Egyptian multiplication Construction of products from sums of doubled quantities
-Mathemagics               Techniques popularized by Arthur Benjamin for rapid calculation
-and mathematical performance.
-Fermi estimation          Decompose an unknown quantity into several approximately
-knowable quantities. [4]
-Competitive mental        Specialized algorithms optimized for speed, precision and
-calculation               unusually large operands. [1
-
 ## stuff beyond arithmetic
 This is where I think the subject gets particularly valuable.
 Mental algebra
