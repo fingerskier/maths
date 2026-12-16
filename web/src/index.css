@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --color-paper: #faf8f3;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f2eee5;
+  --color-border: #e3dccd;
+  --color-ink: #1a1d24;
+  --color-ink-muted: #5a6070;
+  --color-accent: #274c77;
+  --color-accent-soft: #e8eff7;
+  --color-mental: #b4532a;
+  --color-mental-soft: #fbf0ea;
+  --color-success: #246a47;
+  --color-success-soft: #e7f4ed;
+  --color-warn: #9a6700;
+  --color-warn-soft: #fdf6e3;
+  --color-danger: #a62639;
+  --color-danger-soft: #fcecef;
+
+  --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.dark {
+  --color-paper: #12151b;
+  --color-surface: #1a1e27;
+  --color-surface-muted: #222834;
+  --color-border: #2e3545;
+  --color-ink: #f1efe9;
+  --color-ink-muted: #a1a8b8;
+  --color-accent: #6ea4e3;
+  --color-accent-soft: #1d2b3e;
+  --color-mental: #e88b61;
+  --color-mental-soft: #31211b;
+  --color-success: #5cc98f;
+  --color-success-soft: #182e23;
+  --color-warn: #e5b74a;
+  --color-warn-soft: #2f2816;
+  --color-danger: #ef7487;
+  --color-danger-soft: #351b21;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  .katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0.35rem 0;
+  }
+}
